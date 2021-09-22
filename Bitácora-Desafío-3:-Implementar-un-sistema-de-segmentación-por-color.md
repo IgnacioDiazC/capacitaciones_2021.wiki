@@ -1,0 +1,7 @@
+El tema de esta actividad fue modificar un código en Python con la función de identificar a los patitos de Duckietown, programando un identificador de patos por color.
+
+Este fue un desafío en el cual tuve muchos problemas a la hora de crear el código, ya sea con las funciones que se debían implementar o con las variables que ocupaban las funciones. En un principio estudié de la clase junto con el ppt que se presentó, y ya sabiendo la actividad que debíamos enfrentar intenté ir a Python para trabajar en este. Hubieron muchos momentos en que mis soluciones para e código no entregaban ni un solo resultado, pese a estudiarlas y buscar ayuda por internet sentí que iba avanzando pasos muy pequeños, ya que siempre me encontraba con un problema al correr el código. Esto implicó que probara muchas opciones, sin embargo ninguna daba un resultado definitivo a pesar de que lograba entender como debían funcionar las funciones junto con el programa. 
+
+Para lograr avanzar con la tarea tuve que pedir ayuda al docente, el cual me pudo guiar y me ayudó a reforzar mi entendimiento de como debíamos ocupar las herramientas para lograr el objetivo final. Gracias a esto pude comprender mucho mejor el trabajo y cómo debía hacerlo para que finalmente funcionara. Fue un gran escalón que me hizo avanzar.
+
+Finalmente, espero en los siguientes desafíos poder avanzar más por mi mismo, y preguntar de inmediato si me quedo estancado en algo. 
